@@ -1,0 +1,1 @@
+Filters battery stat JSONL records overlapping iCal schedule windows, skips hash-comment lines, and prints a unified diff between baseline and current readings.
